@@ -4,9 +4,9 @@ Thought Bubble, a Tumblr clone, is a social media app that allows users to blog 
 
 2. New account creation, login, and guest/demo login 
 
-    Users can sign up, sign in, and log out
-    Users can use a demo login to try the site
-    Users can't use certain features without logging in
+    Users can sign up, sign in, and log out <br>
+    Users can use a demo login to try the site <br>
+    Users can't use certain features without logging in <br>
 
 3. Post form for various post types
  
