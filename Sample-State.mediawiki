@@ -1,0 +1,57 @@
+{
+  entities: {
+    posts: {
+      1: {
+        id: 1,
+        type: "text",
+        content: "I like my phone",
+        user_id: 3,
+      },
+      2: {
+        id: 2,
+        type: "photo",
+        content: "imgURL",
+        user_id: 3,
+      },
+      3: {
+        id: 3,
+        type: "quote",
+        content: "What light from yonder window breaks...",
+        user_id: 3,
+      }
+    },
+    users: {
+      3: {
+        id: 11,
+        username: "fairy_princess",
+        authored_posts: [1, 2, 3],        
+      },
+      25: {
+        id: 25,
+        username: "bananasRawesome",
+      }
+    },
+    likes: {
+      10: {
+        liker_id: 3,
+        post_id: 1,
+      },
+      11: {
+        liker_id: 25,
+        post_id: 1,
+      },
+      12: {
+        liker_id: 25,
+        post_id: 3,
+      },
+    }
+  },
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    postForm: ["Post cannot be empty"],
+  },
+  session: { currentUserId: 3 }
+}
