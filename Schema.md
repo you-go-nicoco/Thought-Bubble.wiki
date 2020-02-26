@@ -3,17 +3,16 @@
 | column name     | data type | details               |
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
-| username        | string    | not null, unique      |
+| username        | string    | not null, unique, indexed     |
 | email           | string    | not null, unique, indexed      |
 | password_digest | string    | not null              |
 | session_token   | string    | not null, unique, indexed      |
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  |              |
 
-* `username` unique: true
-* `email` unique: true
-* `email` and `session_token` indexed, unique: true
-* `session_token` unique: true
+* `username` indexed, unique: true
+* `email` indexed, unique: true
+* `session_token` indexed, unique: true
 
 ### `Posts`
 
