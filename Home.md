@@ -9,3 +9,7 @@ Welcome to the **Thought Bubble** wiki!
 
 * [Schema](https://github.com/nohani/Thought-Bubble/wiki/Schema)
 
+* [Front End Routes](https://github.com/nohani/Thought-Bubble/wiki/Front-End-Routes)
+
+* [Back End Routes](https://github.com/nohani/Thought-Bubble/wiki/Back-End-Routes)
+
