@@ -1,0 +1,24 @@
+# Component Organization
+
+   * Root
+      * App
+          * NavBar
+          * Main Component
+               * Post Component
+                    
+
+# Routes
+
+    / when not logged in
+        Splash
+    / when logged in
+        Feed
+    /signup
+        Sign-up Form
+    /login
+        Session Form
+    /posts/new
+        Post Form
+    posts/:postId/edit
+        Edit Post
+
