@@ -2,7 +2,7 @@
 
    * Root
       * App
-          * NavBar
+          * PostBar
           * Main Component
                * Post Component
                     
