@@ -2,16 +2,16 @@
 
     * GET / StaticPagesController#root
 
-API Endpoints
-`users`
+API Endpoints<br>
+## `users`
 
     * POST /api/users - user sign up
 
-`session`
+## `session`
 
     * POST /api/session - login
 
-`posts`
+## `posts`
 
     * GET api/posts - returns all posts
     * GET api/posts/:id - returns specific post
