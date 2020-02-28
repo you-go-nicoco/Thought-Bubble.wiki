@@ -11,7 +11,7 @@
 
     / when not logged in
         Splash
-    / when logged in
+    /dashboard when logged in
         Feed
     /signup
         Sign-up Form
