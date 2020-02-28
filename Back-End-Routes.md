@@ -19,3 +19,13 @@ API Endpoints<br>
     * POST api/posts - persists new post to back-end database
     * PATCH api/posts/:id - updates a post and persists new data to back-end database
     * DELETE api/posts/:id - removes a post from the back-end database
+
+## `follows`
+    * POST api/users/:userid/follow - for users to follow another user
+    * DELETE api/users/:userid/follow/ - for users to unfollow another user
+
+## `likes`
+    * POST api/posts/:postid/likes - to like a post
+    * DELETE api/posts/:postid/likes/- to unlike a post
+
+
