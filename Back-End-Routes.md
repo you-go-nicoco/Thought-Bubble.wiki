@@ -21,8 +21,9 @@ API Endpoints<br>
     * DELETE api/posts/:id - removes a post from the back-end database
 
 ## `follows`
-    * POST api/users/:userid/follow - for users to follow another user
-    * DELETE api/users/:userid/follow/ - for users to unfollow another user
+    * POST api/users/:userid/follows - for users to follow another user
+    * DELETE api/users/:userid/follows / - for users to unfollow another user
+    * GET api/users/follows - for a user to see who they follow
 
 ## `likes`
     * POST api/posts/:postid/likes - to like a post
