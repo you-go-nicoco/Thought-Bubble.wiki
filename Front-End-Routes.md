@@ -19,6 +19,9 @@
         Session Form
     /posts/new
         Post Form
-    posts/:postId/edit
+    /posts/:postId/edit
         Edit Post
+    /follows
+        Followers/followees page
+        
 
