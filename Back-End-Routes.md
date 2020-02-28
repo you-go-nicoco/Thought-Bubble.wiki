@@ -10,6 +10,7 @@ API Endpoints<br>
 ## `session`
 
     * POST /api/session - login
+    * DELETE /api/session - logout
 
 ## `posts`
 
