@@ -9,9 +9,9 @@
 
 # Routes
 
-    / when not logged in
+    / when not - logged in
         Splash
-    /dashboard when logged in
+    /dashboard - when logged in
         Feed
     /signup
         Sign-up Form
