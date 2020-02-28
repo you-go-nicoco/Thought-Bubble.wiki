@@ -33,6 +33,7 @@
       3: {
         id: 11,
         username: "fairy_princess",
+        profilephoto: "imageURL",
         authored_posts: [1, 2, 3],
         userLikes: [1, 2],
         followingUserIds: [25],
@@ -41,6 +42,7 @@
       25: {
         id: 25,
         username: "bananasRawesome",
+        profilephoto: "imageURL",
         authored_posts: [1, 2],
         userLikes: [1], 
         followingUserIds: [3],
