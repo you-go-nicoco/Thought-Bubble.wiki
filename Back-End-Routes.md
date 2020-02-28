@@ -23,7 +23,7 @@ API Endpoints<br>
 ## `follows`
     * POST api/users/:userid/follows - for users to follow another user
     * DELETE api/users/:userid/follows / - for users to unfollow another user
-    * GET api/users/follows - for a user to see who they follow/who follows them
+    * GET api/follows/ - for a user to see who they follow/who follows them
 
 ## `likes`
     * POST api/posts/:postid/likes - to like a post
