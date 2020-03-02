@@ -7,7 +7,6 @@
 | email           | string    | not null, unique, indexed      |
 | password_digest | string    | not null              |
 | session_token   | string    | not null, unique, indexed      |
-| profile_photo   | string    | null |
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  |              |
 
