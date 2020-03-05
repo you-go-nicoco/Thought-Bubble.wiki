@@ -3,7 +3,7 @@
     posts: {
       1: {
         id: 1,
-        type: "text",
+        post_type: "text",
         content: "I like my phone",
         user_id: 3,
         numLikes: 3,
@@ -12,7 +12,7 @@
       },
       2: {
         id: 2,
-        type: "photo",
+        post_type: "photo",
         imgUrl: "www.google.com/images/cats.png"
         user_id: 3,
         numLikes: 0,
@@ -21,7 +21,7 @@
       },
       3: {
         id: 3,
-        type: "quote",
+        post_type: "quote",
         content: "What light from yonder window breaks...",
         user_id: 3,
         numLikes: 3, 
