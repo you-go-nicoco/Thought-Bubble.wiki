@@ -19,7 +19,7 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| user_id     | integer   | not null, foreign_key |
+| author_id     | integer   | not null, foreign_key |
 | type        | string    | not null, inclusion   |
 | content     | text      | not null              |
 | created_at  | datetime  | not null              |
