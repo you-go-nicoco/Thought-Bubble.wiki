@@ -15,18 +15,19 @@ Thought Bubble, a Tumblr clone, is a social media app that allows users to blog 
    Users can delete their own posts <br>
    Users can edit their own posts <br>
 
-4. Follows
+4. Likes
+
+   Users can like others' posts <br>
+   Users can unlike others' posts <br>
+
+5. Follows
 
    Users can follow/unfollow other users <br>
    Users can be followed/unfollowed by other users <br>
 
-5. Feed
+
+6. Feed
 
    Users have a feed where they see the posts of people they follow
-
-6. Likes
-
-   Users can like others' posts <br>
-   Users can unlike others' posts <br>
 
 7. Production README 
