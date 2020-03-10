@@ -53,5 +53,5 @@
 
 * `post_id` references the `Posts` table
 * `liker_id` references the `Users` table
-* add index on [post_id, liker_id] columns
+* add index on [`post_id`, `liker_id`] columns
 
